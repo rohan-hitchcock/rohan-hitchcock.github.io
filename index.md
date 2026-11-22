@@ -13,8 +13,9 @@ Melbourne in 2026.
 - "From Global to Local: A Scalable Benchmark for Local Posterior Sampling." **R.&nbsp;Hitchcock**, J. Hoogland. *2025.* [arXiv](https://arxiv.org/abs/2507.21449)
 - "Emergence of Computational Structure in a Neural Network Physics Simulator." **R.&nbsp;Hitchcock**, G. W. Delaney, J. H. Manton, R. Scalzo, J. Zhu. *XAI4Science workshop, ICLR 2025.* [arXiv](https://arxiv.org/abs/2504.11830)
 
-## Research notes
+## Other research
 
+- Lean autoformalisation of some important theorems in singular learning theory. **R.&nbsp;Hitchcock**, B. Snikkers, D. Murfet. *Resolution, November 2026.* [code](https://github.com/resolutionorg/slt)
 - "Interpretability as a Benchmark for Sampling." A. Gordon, **R.&nbsp;Hitchcock**, I. Mouratidis, J. Wind, D. Murfet. *Resolution, September 2026.* [report](https://resolution.org/post/interpretability-as-a-benchmark-for-sampling)
 - "Guide for Sampling Hyperparameter Selection." **R.&nbsp;Hitchcock**, J. Hoogland, G. Wang, A. Gordon. *Timaeus, April 2026.* [report](https://timaeus.co/research/2026-04-21-sampling-guide)
 - "Interpreting the Ising Model." A. Gordon, **R.&nbsp;Hitchcock**, D. Murfet. *Timaeus, April 2026.* [report](https://timaeus.co/research/2026-04-21-spectroscopy-ising)
