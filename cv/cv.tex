@@ -22,13 +22,14 @@
 % a role within a grouped organisation entry (LinkedIn style)
 \newcommand{\role}[1]{\hspace*{1em}#1}
 
-% \work{title}{date}{details}: a publication, note or talk. The quoted title wraps
-% and the date sits right-aligned on its first line.
-\newcommand{\work}[3]{%
+% \work[extra]{title}{date}{details}: a publication, note or talk. The quoted title
+% wraps and the date sits right-aligned on its first line. The optional extra (e.g.
+% a link) follows the title on the same line.
+\newcommand{\work}[4][]{%
   \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{1.5em}}r@{}}
-    ``#1'' & #2 \\
+    ``#2''\if\relax\detokenize{#1}\relax\else\ #1\fi & #3 \\
   \end{tabularx}\par
-  {\raggedright #3\par}\medskip}
+  {\raggedright #4\par}\medskip}
 
 % \workrunin{title}{date}{details}: as \work, but the details follow the title
 % on the same line instead of starting a new one.
@@ -79,9 +80,8 @@
 
         \medskip
 
-        \leftright{\textbf{The Peter Doherty Institute for Infection and Immunity}}{}
-        \leftright{\role{Research Assistant}}{2019--2020}
-        \leftright{\role{Research Intern}}{2018--2019}
+        \leftright{\textbf{Research Assistant}}{2018--2020}
+        \leftright{\textit{The Peter Doherty Institute for Infection and Immunity}}{}
 
     \resumesection{Education}
 
@@ -128,9 +128,8 @@
 
     \resumesection{Other Research}
 
-        \work{Singular Learning Theory in Lean}{2026}
-        {\textbf{R. Hitchcock}, B. Snikkers and D. Murfet. \textit{Resolution.}
-        \href{https://github.com/resolutionorg/slt}{github.com/resolutionorg/slt}}
+        \work[\href{https://github.com/resolutionorg/slt}{github.com/resolutionorg/slt}]{Singular Learning Theory in Lean}{2026}
+        {\textbf{R. Hitchcock}, B. Snikkers and D. Murfet. \textit{Resolution.}}
 
         \work{Interpretability as a Benchmark for Sampling}{2026}
         {A. Gordon, \textbf{R. Hitchcock}, I. Mouratidis, J. Wind and D. Murfet. \textit{Resolution.}}
